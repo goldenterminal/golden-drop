@@ -34,6 +34,26 @@ You’ve prepared a presentation and a budget in the same conversation. You want
 
 The link gives access to the selected delivery. It does not open your chat. Check the documents themselves for comments, hidden sheets and personal information.
 
+## Ask by voice or text
+
+If your AI app supports dictation, say what you want to share in the same chat. Check the filenames in the transcript before you approve the transfer.
+
+> Put the signed agreement and the final price list in one ZIP. Leave out the draft. Give me a link I can send from my phone.
+
+The current Golden Drop tool accepts your file selection. It does **not** accept a custom lifetime, a password or a download limit. Anyone with the active link can download the file. If you need any of those restrictions, wait for a supported option before sharing.
+
+### Planned for Golden Drop Pro
+
+*Design preview. These controls are not available in the current chat tool.*
+
+> Make this link valid for 24 hours or five completed downloads, whichever comes first. Tell me the exact expiry time in my time zone.
+
+- Set a lifetime from 5 minutes to 7 days, extend it or disable the link early.
+- Choose a download limit of up to 20 per link. Five downloads means five completed transfers in total. One person could use all five. Opening the page would not count.
+- Add your logo and colors to an ad-free download page.
+
+**Under consideration** · Password protection, download notifications and replacing a file while keeping its link. A request for a password in chat does not protect a link today.
+
 ## What do I need?
 
 **To send**, use a compatible AI app with Golden Drop connected. The standalone integration uses the Model Context Protocol (MCP). You can use it without installing Golden Terminal, pairing a device or granting shell access. [Set up your first transfer](docs/connect.md)

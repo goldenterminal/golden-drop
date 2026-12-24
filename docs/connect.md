@@ -42,7 +42,7 @@ For an existing attachment, ask for the original by name. A sentence describing 
 | Golden Drop is missing from the chat | Check which workspace you are using and whether the integration is enabled for this conversation. |
 | The assistant can read the text but cannot send the file | Make the actual file available in the chat. For a personal copy, try the AI app’s own download action. |
 | A requested attachment is missing | Identify the missing item. Supply it or explicitly select a smaller set. Do not label a partial ZIP as complete. |
-| The file is too large or the request exceeds a limit | Check the displayed limit. Choose fewer files or split the delivery with the recipient’s agreement. The standalone tool accepts up to 20 files per request. Other limits may apply. |
+| The file is too large or the request exceeds a limit | Check the displayed limit. The standalone tool accepts up to 20 files per request. Other limits may apply. If the full set exceeds a limit, stop and report it. Keep the requested package intact. |
 | Delivery could not be confirmed | Check the latest result before trying again. A second attempt could create another active link. Never substitute a link from an earlier transfer. |
 | The link no longer works | Ask the sender to check the expiry and create a fresh link if appropriate. |
 
