@@ -1,0 +1,55 @@
+[![Golden Drop. Your AI creates. Golden Drop delivers.](assets/cover.webp)](https://drop.goldenterminal.dev/)
+
+# Golden Drop
+
+Share selected files from an AI chat with **one temporary download link**. A single file keeps its original contents. Multiple files travel together in one ZIP. The recipient opens the link in a browser and downloads the result without a Golden account.
+
+[Connect Golden Drop](docs/connect.md) · [Try a prompt](docs/examples.md) · [Check link privacy](docs/privacy.md) · [Visit the website](https://drop.goldenterminal.dev/)
+
+## Try it with two files
+
+You’ve prepared a presentation and a budget in the same conversation. You want to send both to a colleague from your phone, without sharing the conversation or the drafts.
+
+> Use Golden Drop to put the final slides and budget in one ZIP. Leave out the drafts. Give me one temporary link and tell me when it expires.
+
+![Example showing slides.pptx and budget.xlsx bundled into project.zip, with Download file and four ways to share the link](assets/example.webp)
+
+*Illustration with sample files. The actual download page shows the name, size and expiration time for your delivery.*
+
+1. **Select the files in chat.** Name the exact versions you want. Your AI app must be able to transfer the files themselves.
+2. **Check the result.** Confirm the file count and expiration time. If the package matters, open the ZIP yourself and check the contents before forwarding it.
+3. **Share the link.** Open the download page and choose **WhatsApp**, **Email**, **Telegram** or **Copy link**. You choose the recipient and send the message. Golden Drop does not message anyone automatically.
+
+> [!IMPORTANT]
+> Anyone with the active link can download the file and forward the link. Send it only to people you trust. Expiration cannot recall copies that someone already saved.
+
+## Choose exactly what goes out
+
+| What you ask for | What the recipient gets |
+| --- | --- |
+| “Return the original document I attached, unchanged.” | The original file, if your AI app can supply it. |
+| “Share only the PDF you just created.” | One PDF. No original attachment or earlier draft. |
+| “Send the original document and the final spreadsheet together.” | One ZIP containing those two files. |
+| “Send the latest version” when two versions are unclear. | Clarify which file you mean before creating a link. |
+
+The link gives access to the selected delivery. It does not open your chat. Check the documents themselves for comments, hidden sheets and personal information.
+
+## What do I need?
+
+**To send**, use a compatible AI app with Golden Drop connected. The standalone integration uses the Model Context Protocol (MCP). You can use it without installing Golden Terminal, pairing a device or granting shell access. [Set up your first transfer](docs/connect.md)
+
+**To receive**, open the link before it expires and choose **Download file**. You can save it on a phone or computer. [Help with a download](docs/receiving.md)
+
+**Already using Golden Terminal?** If your connected app exposes `share_files`, you can use that integration for delivery. The standalone Golden Drop tool is called `create_download_link`.
+
+## Is Golden Drop open source?
+
+Golden Drop is a hosted, closed-source service. This repository contains user guides, examples and illustrations. It includes no server or connector implementation.
+
+## Support and feedback
+
+- [Examples for everyday tasks](docs/examples.md) and [troubleshooting](docs/connect.md#when-a-transfer-fails)
+- [How Golden Drop handles files](docs/privacy.md) and [how to report a security issue](SECURITY.md)
+- [Report a documentation error](https://github.com/goldenterminal/golden-drop/issues/new) with a page name and a generic example. Keep download links, files and account details out of GitHub issues.
+
+[How it works](https://drop.goldenterminal.dev/how-it-works/) · [Security](https://drop.goldenterminal.dev/security/) · [Privacy](https://drop.goldenterminal.dev/privacy/) · [Terms](https://drop.goldenterminal.dev/terms/)
