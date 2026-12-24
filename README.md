@@ -2,11 +2,40 @@
 
 # Golden Drop
 
-Share selected files from an AI chat with **one temporary download link**. A single file keeps its original contents. Multiple files travel together in one ZIP. The recipient opens the link in a browser and downloads the result without a Golden account.
+Share selected files from an AI chat with **one temporary download link**. A single file keeps its original contents. Multiple files travel together in one ZIP. With **Golden Drop Pro**, you can set an expiration time, require a password and limit downloads directly from chat.
 
-[Connect Golden Drop](docs/connect.md) · [Try a prompt](docs/examples.md) · [Check link privacy](docs/privacy.md) · [Visit the website](https://drop.goldenterminal.dev/)
+The recipient opens the link in a browser and downloads the result without a Golden account.
 
-## Try it with two files
+[Connect Golden Drop](docs/connect.md) · [Manage links in chat](#manage-links-directly-from-chat) · [Check link privacy](docs/privacy.md) · [Visit the website](https://drop.goldenterminal.dev/)
+
+## Manage links directly from chat
+
+Send a proposal to a client, give them a week to review it and cap the number of downloads. Start with one request in your AI chat.
+
+> Create a password-protected link for proposal.pdf. Keep it active for seven days or five completed downloads, whichever comes first. Tell me when it expires in my time zone.
+
+With **Golden Drop Pro**, you can manage that same link as the project changes.
+
+| When you need to… | Ask in the same chat |
+| --- | --- |
+| Check the link | “When does the proposal link expire? How many downloads are left?” |
+| Get a notification | “Let me know when someone downloads the proposal for the first time.” |
+| Give the client more time | “Extend the proposal link by two days. Keep the password and download limit.” |
+| Correct a mistake | “Replace the proposal with proposal-v2.pdf. Keep the same link and access settings.” |
+| Close access early | “Disable the proposal link now and confirm it’s inactive.” |
+
+**Five downloads means five completed transfers across all recipients.** One person can use all five. Opening the download page doesn’t count. Replacing the file or disabling the link cannot change copies that people have already saved.
+
+### Choose the rules for each delivery
+
+- **Expiration** · Set a lifetime from 5 minutes to 7 days. For a short review, try “Make this link expire in 45 minutes.”
+- **Downloads** · Allow up to 20 completed downloads per link. For a single handoff, try “Close the link after the first download.”
+- **Branding** · Use your logo and colors on an ad-free download page. Try “Use my agency’s branding for this delivery.”
+
+> [!IMPORTANT]
+> Check the confirmed settings before sharing. If password protection, expiry or a download limit is missing, don’t send the link. Anyone with an unprotected active link can download the file. Share the password through a separate channel.
+
+## Share two files from your phone
 
 You’ve prepared a presentation and a budget in the same conversation. You want to send both to a colleague from your phone, without sharing the conversation or the drafts.
 
@@ -20,9 +49,6 @@ You’ve prepared a presentation and a budget in the same conversation. You want
 2. **Check the result.** Confirm the file count and expiration time. If the package matters, open the ZIP yourself and check the contents before forwarding it.
 3. **Share the link.** Open the download page and choose **WhatsApp**, **Email**, **Telegram** or **Copy link**. You choose the recipient and send the message. Golden Drop does not message anyone automatically.
 
-> [!IMPORTANT]
-> Anyone with the active link can download the file and forward the link. Send it only to people you trust. Expiration cannot recall copies that someone already saved.
-
 ## Choose exactly what goes out
 
 | What you ask for | What the recipient gets |
@@ -34,31 +60,11 @@ You’ve prepared a presentation and a budget in the same conversation. You want
 
 The link gives access to the selected delivery. It does not open your chat. Check the documents themselves for comments, hidden sheets and personal information.
 
-## Ask by voice or text
-
-If your AI app supports dictation, say what you want to share in the same chat. Check the filenames in the transcript before you approve the transfer.
-
-> Put the signed agreement and the final price list in one ZIP. Leave out the draft. Give me a link I can send from my phone.
-
-The current Golden Drop tool accepts your file selection. It does **not** accept a custom lifetime, a password or a download limit. Anyone with the active link can download the file. If you need any of those restrictions, wait for a supported option before sharing.
-
-### Planned for Golden Drop Pro
-
-*Design preview. These controls are not available in the current chat tool.*
-
-> Make this link valid for 24 hours or five completed downloads, whichever comes first. Tell me the exact expiry time in my time zone.
-
-- Set a lifetime from 5 minutes to 7 days, extend it or disable the link early.
-- Choose a download limit of up to 20 per link. Five downloads means five completed transfers in total. One person could use all five. Opening the page would not count.
-- Add your logo and colors to an ad-free download page.
-
-**Under consideration** · Password protection, download notifications and replacing a file while keeping its link. A request for a password in chat does not protect a link today.
-
 ## What do I need?
 
 **To send**, use a compatible AI app with Golden Drop connected. The standalone integration uses the Model Context Protocol (MCP). You can use it without installing Golden Terminal, pairing a device or granting shell access. [Set up your first transfer](docs/connect.md)
 
-**To receive**, open the link before it expires and choose **Download file**. You can save it on a phone or computer. [Help with a download](docs/receiving.md)
+**To receive**, open the link before it expires, enter the password if prompted and choose **Download file**. You can save it on a phone or computer. [Help with a download](docs/receiving.md)
 
 **Already using Golden Terminal?** If your connected app exposes `share_files`, you can use that integration for delivery. The standalone Golden Drop tool is called `create_download_link`.
 
