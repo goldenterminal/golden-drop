@@ -74,6 +74,10 @@ Golden Drop is a hosted, closed-source service. This repository contains user gu
 
 ## Support and feedback
 
+- **File delivery and account help** · [support@goldenterminal.dev](mailto:support@goldenterminal.dev)
+- **Subscriptions and billing** · [billing@goldenterminal.dev](mailto:billing@goldenterminal.dev)
+- **Report an abusive link** · [abuse@goldenterminal.dev](mailto:abuse@goldenterminal.dev). [Reporting instructions](SECURITY.md#suspected-abuse-of-a-link)
+
 - [Examples for everyday tasks](docs/examples.md) and [troubleshooting](docs/connect.md#when-a-transfer-fails)
 - [How Golden Drop handles files](docs/privacy.md) and [how to report a security issue](SECURITY.md)
 - [Report a documentation error](https://github.com/goldenterminal/golden-drop/issues/new) with a page name and a generic example. Keep download links, files and account details out of GitHub issues.
